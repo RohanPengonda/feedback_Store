@@ -1,6 +1,6 @@
-# Daily Tasks Feedback API
+# Feedback Store
 
-This project is a Node.js backend API for managing feedback on daily tasks. It uses Express for routing, Mongoose for MongoDB integration, and supports CORS for cross-origin requests. Environment variables are managed with dotenv.
+This project is a Node.js backend API for managing feedbacks. It uses Express for routing, Mongoose for MongoDB integration, and supports CORS for cross-origin requests. Environment variables are managed with dotenv.
 
 ## Features
 
@@ -80,6 +80,23 @@ A sample React component (`Feedback.jsx`) is provided for submitting feedback to
 - Enter feedback in the textarea.
 - Click "Submit" to send feedback to the backend.
 - Click "Clear" to reset the input field.
+
+## Frontend Project Structure
+
+```
+feedback_store/
+├── src/
+│   ├── components/
+│   │   ├── Feedback.jsx
+│   │   └── ShowFeedback.jsx
+│   ├── App.jsx
+│   ├── index.js
+│   └── ...
+├── public/
+│   └── index.html
+├── package.json
+└── ...
+```
 
 ## License
 
